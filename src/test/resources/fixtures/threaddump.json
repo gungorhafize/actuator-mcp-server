@@ -1,0 +1,2980 @@
+{
+ "threads": [
+  {
+   "blockedCount": 5,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockOwnerId": -1,
+   "lockedMonitors": [],
+   "lockedSynchronizers": [],
+   "priority": 10,
+   "stackTrace": [
+    {
+     "className": "java.lang.ref.Reference",
+     "fileName": "Reference.java",
+     "lineNumber": -2,
+     "methodName": "waitForReferencePendingList",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": true
+    },
+    {
+     "className": "java.lang.ref.Reference",
+     "fileName": "Reference.java",
+     "lineNumber": 253,
+     "methodName": "processPendingReferences",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.ref.Reference$ReferenceHandler",
+     "fileName": "Reference.java",
+     "lineNumber": 215,
+     "methodName": "run",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 2,
+   "threadName": "Reference Handler",
+   "threadState": "RUNNABLE",
+   "waitedCount": 0,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 2,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "java.lang.ref.ReferenceQueue$Lock",
+    "identityHashCode": 1701932691
+   },
+   "lockName": "java.lang.ref.ReferenceQueue$Lock@65716e93",
+   "lockOwnerId": -1,
+   "lockedMonitors": [],
+   "lockedSynchronizers": [],
+   "priority": 8,
+   "stackTrace": [
+    {
+     "className": "java.lang.Object",
+     "fileName": "Object.java",
+     "lineNumber": -2,
+     "methodName": "wait",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": true
+    },
+    {
+     "className": "java.lang.ref.ReferenceQueue",
+     "fileName": "ReferenceQueue.java",
+     "lineNumber": 155,
+     "methodName": "remove",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.ref.ReferenceQueue",
+     "fileName": "ReferenceQueue.java",
+     "lineNumber": 176,
+     "methodName": "remove",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.ref.Finalizer$FinalizerThread",
+     "fileName": "Finalizer.java",
+     "lineNumber": 172,
+     "methodName": "run",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 3,
+   "threadName": "Finalizer",
+   "threadState": "WAITING",
+   "waitedCount": 3,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 167,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "java.util.concurrent.SynchronousQueue$TransferQueue",
+    "identityHashCode": 1270761237
+   },
+   "lockName": "java.util.concurrent.SynchronousQueue$TransferQueue@4bbe4715",
+   "lockOwnerId": -1,
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 1761864974
+    },
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 873730879
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "jdk.internal.misc.Unsafe",
+     "fileName": "Unsafe.java",
+     "lineNumber": -2,
+     "methodName": "park",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": true
+    },
+    {
+     "className": "java.util.concurrent.locks.LockSupport",
+     "fileName": "LockSupport.java",
+     "lineNumber": 252,
+     "methodName": "parkNanos",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.util.concurrent.SynchronousQueue$TransferQueue",
+     "fileName": "SynchronousQueue.java",
+     "lineNumber": 704,
+     "methodName": "transfer",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.util.concurrent.SynchronousQueue",
+     "fileName": "SynchronousQueue.java",
+     "lineNumber": 903,
+     "methodName": "poll",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.util.ConcurrentBag",
+     "fileName": "ConcurrentBag.java",
+     "lineNumber": 192,
+     "methodName": "borrow",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.pool.HikariPool",
+     "fileName": "HikariPool.java",
+     "lineNumber": 160,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.pool.HikariPool",
+     "fileName": "HikariPool.java",
+     "lineNumber": 142,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.HikariDataSource",
+     "fileName": "HikariDataSource.java",
+     "lineNumber": 127,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 149,
+     "methodName": "fetchConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 107,
+     "methodName": "doGetConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 70,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.core.JdbcTemplate",
+     "fileName": "JdbcTemplate.java",
+     "lineNumber": 351,
+     "methodName": "execute",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ReportService",
+     "fileName": "ReportService.java",
+     "lineNumber": 19,
+     "methodName": "daily",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 48,
+     "methodName": "dailyReport",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor10",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 26,
+   "threadName": "http-nio-8080-exec-2",
+   "threadState": "TIMED_WAITING",
+   "waitedCount": 104,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 217,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "com.example.shop.InventoryService",
+    "identityHashCode": 1650666316
+   },
+   "lockName": "com.example.shop.InventoryService@62632b4c",
+   "lockOwnerId": 65,
+   "lockOwnerName": "http-nio-8080-exec-12",
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 236275784
+    },
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 355759494
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "com.example.shop.InventoryService",
+     "fileName": "InventoryService.java",
+     "lineNumber": 14,
+     "methodName": "count",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 63,
+     "methodName": "stock",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor9",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.CharacterEncodingFilter",
+     "fileName": "CharacterEncodingFilter.java",
+     "lineNumber": 215,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardWrapperValve",
+     "fileName": "StandardWrapperValve.java",
+     "lineNumber": 164,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardContextValve",
+     "fileName": "StandardContextValve.java",
+     "lineNumber": 77,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.authenticator.AuthenticatorBase",
+     "fileName": "AuthenticatorBase.java",
+     "lineNumber": 540,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardHostValve",
+     "fileName": "StandardHostValve.java",
+     "lineNumber": 118,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.valves.ErrorReportValve",
+     "fileName": "ErrorReportValve.java",
+     "lineNumber": 86,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardEngineValve",
+     "fileName": "StandardEngineValve.java",
+     "lineNumber": 71,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.connector.CoyoteAdapter",
+     "fileName": "CoyoteAdapter.java",
+     "lineNumber": 348,
+     "methodName": "service",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 27,
+   "threadName": "http-nio-8080-exec-3",
+   "threadState": "BLOCKED",
+   "waitedCount": 106,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 284,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "java.util.concurrent.SynchronousQueue$TransferQueue",
+    "identityHashCode": 1270761237
+   },
+   "lockName": "java.util.concurrent.SynchronousQueue$TransferQueue@4bbe4715",
+   "lockOwnerId": -1,
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 384438050
+    },
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 781227675
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "jdk.internal.misc.Unsafe",
+     "fileName": "Unsafe.java",
+     "lineNumber": -2,
+     "methodName": "park",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": true
+    },
+    {
+     "className": "java.util.concurrent.locks.LockSupport",
+     "fileName": "LockSupport.java",
+     "lineNumber": 252,
+     "methodName": "parkNanos",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.util.concurrent.SynchronousQueue$TransferQueue",
+     "fileName": "SynchronousQueue.java",
+     "lineNumber": 704,
+     "methodName": "transfer",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.util.concurrent.SynchronousQueue",
+     "fileName": "SynchronousQueue.java",
+     "lineNumber": 903,
+     "methodName": "poll",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.util.ConcurrentBag",
+     "fileName": "ConcurrentBag.java",
+     "lineNumber": 192,
+     "methodName": "borrow",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.pool.HikariPool",
+     "fileName": "HikariPool.java",
+     "lineNumber": 160,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.pool.HikariPool",
+     "fileName": "HikariPool.java",
+     "lineNumber": 142,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.HikariDataSource",
+     "fileName": "HikariDataSource.java",
+     "lineNumber": 127,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 149,
+     "methodName": "fetchConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 107,
+     "methodName": "doGetConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 70,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.core.JdbcTemplate",
+     "fileName": "JdbcTemplate.java",
+     "lineNumber": 351,
+     "methodName": "execute",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ReportService",
+     "fileName": "ReportService.java",
+     "lineNumber": 19,
+     "methodName": "daily",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 48,
+     "methodName": "dailyReport",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor10",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 28,
+   "threadName": "http-nio-8080-exec-4",
+   "threadState": "TIMED_WAITING",
+   "waitedCount": 113,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 279,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "com.example.shop.InventoryService",
+    "identityHashCode": 1650666316
+   },
+   "lockName": "com.example.shop.InventoryService@62632b4c",
+   "lockOwnerId": 65,
+   "lockOwnerName": "http-nio-8080-exec-12",
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 1627160387
+    },
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 878313482
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "com.example.shop.InventoryService",
+     "fileName": "InventoryService.java",
+     "lineNumber": 14,
+     "methodName": "count",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 63,
+     "methodName": "stock",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor9",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.CharacterEncodingFilter",
+     "fileName": "CharacterEncodingFilter.java",
+     "lineNumber": 215,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardWrapperValve",
+     "fileName": "StandardWrapperValve.java",
+     "lineNumber": 164,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardContextValve",
+     "fileName": "StandardContextValve.java",
+     "lineNumber": 77,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.authenticator.AuthenticatorBase",
+     "fileName": "AuthenticatorBase.java",
+     "lineNumber": 540,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardHostValve",
+     "fileName": "StandardHostValve.java",
+     "lineNumber": 118,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.valves.ErrorReportValve",
+     "fileName": "ErrorReportValve.java",
+     "lineNumber": 86,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardEngineValve",
+     "fileName": "StandardEngineValve.java",
+     "lineNumber": 71,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.connector.CoyoteAdapter",
+     "fileName": "CoyoteAdapter.java",
+     "lineNumber": 348,
+     "methodName": "service",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 29,
+   "threadName": "http-nio-8080-exec-5",
+   "threadState": "BLOCKED",
+   "waitedCount": 97,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 267,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "java.util.concurrent.SynchronousQueue$TransferQueue",
+    "identityHashCode": 1270761237
+   },
+   "lockName": "java.util.concurrent.SynchronousQueue$TransferQueue@4bbe4715",
+   "lockOwnerId": -1,
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 383882703
+    },
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 541286485
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "jdk.internal.misc.Unsafe",
+     "fileName": "Unsafe.java",
+     "lineNumber": -2,
+     "methodName": "park",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": true
+    },
+    {
+     "className": "java.util.concurrent.locks.LockSupport",
+     "fileName": "LockSupport.java",
+     "lineNumber": 252,
+     "methodName": "parkNanos",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.util.concurrent.SynchronousQueue$TransferQueue",
+     "fileName": "SynchronousQueue.java",
+     "lineNumber": 704,
+     "methodName": "transfer",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.util.concurrent.SynchronousQueue",
+     "fileName": "SynchronousQueue.java",
+     "lineNumber": 903,
+     "methodName": "poll",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.util.ConcurrentBag",
+     "fileName": "ConcurrentBag.java",
+     "lineNumber": 192,
+     "methodName": "borrow",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.pool.HikariPool",
+     "fileName": "HikariPool.java",
+     "lineNumber": 160,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.pool.HikariPool",
+     "fileName": "HikariPool.java",
+     "lineNumber": 142,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.zaxxer.hikari.HikariDataSource",
+     "fileName": "HikariDataSource.java",
+     "lineNumber": 127,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 149,
+     "methodName": "fetchConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 107,
+     "methodName": "doGetConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.datasource.DataSourceUtils",
+     "fileName": "DataSourceUtils.java",
+     "lineNumber": 70,
+     "methodName": "getConnection",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.jdbc.core.JdbcTemplate",
+     "fileName": "JdbcTemplate.java",
+     "lineNumber": 351,
+     "methodName": "execute",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ReportService",
+     "fileName": "ReportService.java",
+     "lineNumber": 19,
+     "methodName": "daily",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 48,
+     "methodName": "dailyReport",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor10",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 30,
+   "threadName": "http-nio-8080-exec-6",
+   "threadState": "TIMED_WAITING",
+   "waitedCount": 116,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 10,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "com.example.shop.InventoryService",
+    "identityHashCode": 1650666316
+   },
+   "lockName": "com.example.shop.InventoryService@62632b4c",
+   "lockOwnerId": 65,
+   "lockOwnerName": "http-nio-8080-exec-12",
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 1959219756
+    },
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 732190651
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "com.example.shop.InventoryService",
+     "fileName": "InventoryService.java",
+     "lineNumber": 14,
+     "methodName": "count",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 63,
+     "methodName": "stock",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor9",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.CharacterEncodingFilter",
+     "fileName": "CharacterEncodingFilter.java",
+     "lineNumber": 215,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardWrapperValve",
+     "fileName": "StandardWrapperValve.java",
+     "lineNumber": 164,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardContextValve",
+     "fileName": "StandardContextValve.java",
+     "lineNumber": 77,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.authenticator.AuthenticatorBase",
+     "fileName": "AuthenticatorBase.java",
+     "lineNumber": 540,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardHostValve",
+     "fileName": "StandardHostValve.java",
+     "lineNumber": 118,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.valves.ErrorReportValve",
+     "fileName": "ErrorReportValve.java",
+     "lineNumber": 86,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardEngineValve",
+     "fileName": "StandardEngineValve.java",
+     "lineNumber": 71,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.connector.CoyoteAdapter",
+     "fileName": "CoyoteAdapter.java",
+     "lineNumber": 348,
+     "methodName": "service",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 32,
+   "threadName": "http-nio-8080-exec-8",
+   "threadState": "BLOCKED",
+   "waitedCount": 96,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 1,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockOwnerId": -1,
+   "lockedMonitors": [
+    {
+     "className": "com.example.shop.InventoryService",
+     "identityHashCode": 1650666316,
+     "lockedStackDepth": 0,
+     "lockedStackFrame": {
+      "className": "com.example.shop.InventoryService",
+      "fileName": "InventoryService.java",
+      "lineNumber": 17,
+      "methodName": "count",
+      "nativeMethod": false
+     }
+    }
+   ],
+   "lockedSynchronizers": [
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 467508326
+    },
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 830762973
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "com.example.shop.InventoryService",
+     "fileName": "InventoryService.java",
+     "lineNumber": 17,
+     "methodName": "count",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 63,
+     "methodName": "stock",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor9",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.CharacterEncodingFilter",
+     "fileName": "CharacterEncodingFilter.java",
+     "lineNumber": 215,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardWrapperValve",
+     "fileName": "StandardWrapperValve.java",
+     "lineNumber": 164,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardContextValve",
+     "fileName": "StandardContextValve.java",
+     "lineNumber": 77,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.authenticator.AuthenticatorBase",
+     "fileName": "AuthenticatorBase.java",
+     "lineNumber": 540,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardHostValve",
+     "fileName": "StandardHostValve.java",
+     "lineNumber": 118,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.valves.ErrorReportValve",
+     "fileName": "ErrorReportValve.java",
+     "lineNumber": 86,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardEngineValve",
+     "fileName": "StandardEngineValve.java",
+     "lineNumber": 71,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.connector.CoyoteAdapter",
+     "fileName": "CoyoteAdapter.java",
+     "lineNumber": 348,
+     "methodName": "service",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 65,
+   "threadName": "http-nio-8080-exec-12",
+   "threadState": "RUNNABLE",
+   "waitedCount": 8,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 2,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "com.example.shop.InventoryService",
+    "identityHashCode": 1650666316
+   },
+   "lockName": "com.example.shop.InventoryService@62632b4c",
+   "lockOwnerId": 65,
+   "lockOwnerName": "http-nio-8080-exec-12",
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 1979255582
+    },
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 1804827088
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "com.example.shop.InventoryService",
+     "fileName": "InventoryService.java",
+     "lineNumber": 14,
+     "methodName": "count",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 63,
+     "methodName": "stock",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor9",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.CharacterEncodingFilter",
+     "fileName": "CharacterEncodingFilter.java",
+     "lineNumber": 215,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardWrapperValve",
+     "fileName": "StandardWrapperValve.java",
+     "lineNumber": 164,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardContextValve",
+     "fileName": "StandardContextValve.java",
+     "lineNumber": 77,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.authenticator.AuthenticatorBase",
+     "fileName": "AuthenticatorBase.java",
+     "lineNumber": 540,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardHostValve",
+     "fileName": "StandardHostValve.java",
+     "lineNumber": 118,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.valves.ErrorReportValve",
+     "fileName": "ErrorReportValve.java",
+     "lineNumber": 86,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardEngineValve",
+     "fileName": "StandardEngineValve.java",
+     "lineNumber": 71,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.connector.CoyoteAdapter",
+     "fileName": "CoyoteAdapter.java",
+     "lineNumber": 348,
+     "methodName": "service",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 68,
+   "threadName": "http-nio-8080-exec-15",
+   "threadState": "BLOCKED",
+   "waitedCount": 2,
+   "waitedTime": -1
+  },
+  {
+   "blockedCount": 2,
+   "blockedTime": -1,
+   "daemon": true,
+   "inNative": false,
+   "lockInfo": {
+    "className": "com.example.shop.InventoryService",
+    "identityHashCode": 1650666316
+   },
+   "lockName": "com.example.shop.InventoryService@62632b4c",
+   "lockOwnerId": 65,
+   "lockOwnerName": "http-nio-8080-exec-12",
+   "lockedMonitors": [],
+   "lockedSynchronizers": [
+    {
+     "className": "java.util.concurrent.locks.ReentrantLock$NonfairSync",
+     "identityHashCode": 1645403654
+    },
+    {
+     "className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+     "identityHashCode": 2040428688
+    }
+   ],
+   "priority": 5,
+   "stackTrace": [
+    {
+     "className": "com.example.shop.InventoryService",
+     "fileName": "InventoryService.java",
+     "lineNumber": 14,
+     "methodName": "count",
+     "nativeMethod": false
+    },
+    {
+     "className": "com.example.shop.ShopController",
+     "fileName": "ShopController.java",
+     "lineNumber": 63,
+     "methodName": "stock",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.GeneratedMethodAccessor9",
+     "lineNumber": -1,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "jdk.internal.reflect.DelegatingMethodAccessorImpl",
+     "fileName": "DelegatingMethodAccessorImpl.java",
+     "lineNumber": 43,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "java.lang.reflect.Method",
+     "fileName": "Method.java",
+     "lineNumber": 569,
+     "methodName": "invoke",
+     "moduleName": "java.base",
+     "moduleVersion": "17.0.12",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 241,
+     "methodName": "doInvoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.method.support.InvocableHandlerMethod",
+     "fileName": "InvocableHandlerMethod.java",
+     "lineNumber": 173,
+     "methodName": "invokeForRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+     "fileName": "ServletInvocableHandlerMethod.java",
+     "lineNumber": 106,
+     "methodName": "invokeAndHandle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 927,
+     "methodName": "invokeHandlerMethod",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+     "fileName": "RequestMappingHandlerAdapter.java",
+     "lineNumber": 846,
+     "methodName": "handleInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+     "fileName": "AbstractHandlerMethodAdapter.java",
+     "lineNumber": 75,
+     "methodName": "handle",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 952,
+     "methodName": "doDispatch",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.DispatcherServlet",
+     "fileName": "DispatcherServlet.java",
+     "lineNumber": 855,
+     "methodName": "doService",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 990,
+     "methodName": "processRequest",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 879,
+     "methodName": "doGet",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 637,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.servlet.FrameworkServlet",
+     "fileName": "FrameworkServlet.java",
+     "lineNumber": 861,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "jakarta.servlet.http.HttpServlet",
+     "fileName": "HttpServlet.java",
+     "lineNumber": 725,
+     "methodName": "service",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 132,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.tomcat.websocket.server.WsFilter",
+     "fileName": "WsFilter.java",
+     "lineNumber": 59,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.RequestContextFilter",
+     "fileName": "RequestContextFilter.java",
+     "lineNumber": 89,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.FormContentFilter",
+     "fileName": "FormContentFilter.java",
+     "lineNumber": 82,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.ServerHttpObservationFilter",
+     "fileName": "ServerHttpObservationFilter.java",
+     "lineNumber": 102,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.CharacterEncodingFilter",
+     "fileName": "CharacterEncodingFilter.java",
+     "lineNumber": 215,
+     "methodName": "doFilterInternal",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.springframework.web.filter.OncePerRequestFilter",
+     "fileName": "OncePerRequestFilter.java",
+     "lineNumber": 105,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.ApplicationFilterChain",
+     "fileName": "ApplicationFilterChain.java",
+     "lineNumber": 111,
+     "methodName": "doFilter",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardWrapperValve",
+     "fileName": "StandardWrapperValve.java",
+     "lineNumber": 164,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardContextValve",
+     "fileName": "StandardContextValve.java",
+     "lineNumber": 77,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.authenticator.AuthenticatorBase",
+     "fileName": "AuthenticatorBase.java",
+     "lineNumber": 540,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardHostValve",
+     "fileName": "StandardHostValve.java",
+     "lineNumber": 118,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.valves.ErrorReportValve",
+     "fileName": "ErrorReportValve.java",
+     "lineNumber": 86,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.core.StandardEngineValve",
+     "fileName": "StandardEngineValve.java",
+     "lineNumber": 71,
+     "methodName": "invoke",
+     "nativeMethod": false
+    },
+    {
+     "className": "org.apache.catalina.connector.CoyoteAdapter",
+     "fileName": "CoyoteAdapter.java",
+     "lineNumber": 348,
+     "methodName": "service",
+     "nativeMethod": false
+    }
+   ],
+   "suspended": false,
+   "threadId": 72,
+   "threadName": "http-nio-8080-exec-19",
+   "threadState": "BLOCKED",
+   "waitedCount": 3,
+   "waitedTime": -1
+  }
+ ]
+}
