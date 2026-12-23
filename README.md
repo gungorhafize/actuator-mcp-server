@@ -228,7 +228,8 @@ Inside a container `localhost` is the container itself; `host.docker.internal` r
 
 ### Several applications
 
-`ACTUATOR_URL` configures one application, named `app`. For more, give each a name:
+`ACTUATOR_URL` configures one application, named `app`. For more, give each a name; `app` is then only there if you
+set `ACTUATOR_URL` too:
 
 ```json
 "args": [
@@ -356,7 +357,7 @@ They are constants in
 
 | Setting | Environment variable | Default |
 |---|---|---|
-| `actuator.apps.app.url` | `ACTUATOR_URL` | `http://localhost:8080/actuator` |
+| `actuator.apps.app.url` | `ACTUATOR_URL` | `http://localhost:8080/actuator`, if no other application is configured |
 | `actuator.apps.app.username` / `password` | `ACTUATOR_USERNAME` / `ACTUATOR_PASSWORD` | none |
 | `actuator.apps.app.token` | `ACTUATOR_TOKEN` | none |
 | `actuator.apps.<name>.url` (and the rest) | | more applications |
@@ -370,12 +371,13 @@ They are constants in
 ./mvnw verify
 ```
 
-47 tests, no network access needed. External calls go to a local HTTP server
+52 tests, no network access needed. External calls go to a local HTTP server
 ([`FakeActuator`](src/test/java/dev/actuatormcp/FakeActuator.java)) that imitates Actuator.
 
 | Test class | Covers |
 |---|---|
 | `ActuatorClientTest` | Basic auth and bearer tokens, credentials kept out of messages, 404 / 401 / 503 / HTML answers, an application that is not running, choosing among several applications |
+| `ActuatorPropertiesTest` | Which applications `application.yml` configures: the local default, named applications, `ACTUATOR_URL` |
 | `PerformanceDiagnosisTest` | A healthy application, one with every problem at once (severity order, messages), few-request error rates, missing metrics, an application that does not answer |
 | `ThreadDumpAnalyzerTest` | A **real** thread dump of the demo application under load: blocked threads and the lock owner, hotspots in application code; deadlock cycles |
 | `HttpStatsTest`, `MetricsTest` | Per-endpoint numbers, Actuator URIs left out, tag encoding, rejected names, typo suggestions |

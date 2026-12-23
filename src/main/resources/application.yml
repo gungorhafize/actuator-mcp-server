@@ -28,8 +28,9 @@ logging:
 actuator:
   apps:
     # One application from environment variables. Add more as actuator.apps.<name>.url=...
+    # When no application has a URL, this one is http://localhost:8080/actuator (see ActuatorProperties).
     app:
-      url: ${ACTUATOR_URL:http://localhost:8080/actuator}
+      url: ${ACTUATOR_URL:}
       username: ${ACTUATOR_USERNAME:}
       password: ${ACTUATOR_PASSWORD:}
       token: ${ACTUATOR_TOKEN:}
