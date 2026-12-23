@@ -1,0 +1,2 @@
+anthropic[mcp]==2.25.0
+mcp==2.4.1
