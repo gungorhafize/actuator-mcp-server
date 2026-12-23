@@ -1,0 +1,8 @@
+{"levels":["OFF","ERROR","WARN","INFO","DEBUG","TRACE"],"loggers":{
+ "ROOT":{"configuredLevel":"INFO","effectiveLevel":"INFO"},
+ "com.example":{"effectiveLevel":"INFO"},
+ "com.example.shop":{"configuredLevel":"DEBUG","effectiveLevel":"DEBUG"},
+ "com.example.shop.ReportService":{"effectiveLevel":"DEBUG"},
+ "org.springframework":{"effectiveLevel":"INFO"},
+ "org.springframework.web":{"configuredLevel":"WARN","effectiveLevel":"WARN"}},
+ "groups":{"web":{"configuredLevel":null,"members":["org.springframework.web"]}}}
