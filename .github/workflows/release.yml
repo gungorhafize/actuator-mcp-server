@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      - name: Check that the tag matches the version in pom.xml
+        run: |
+          version=$(./mvnw -B -q help:evaluate -Dexpression=project.version -DforceStdout)
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match pom.xml version $version"
+            exit 1
+          fi
+      - name: Build and test
+        run: ./mvnw -B verify
+      - name: Publish the jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd target
+          sha256sum actuator-mcp-server.jar > actuator-mcp-server.jar.sha256
+          gh release create "$GITHUB_REF_NAME" actuator-mcp-server.jar actuator-mcp-server.jar.sha256 --generate-notes
