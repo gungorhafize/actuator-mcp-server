@@ -1,0 +1,40 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: demo-shop
+  datasource:
+    url: jdbc:h2:mem:shop
+    username: shop
+    password: demo-db-password
+    hikari:
+      # small on purpose: /api/reports holds a connection while it is slow
+      maximum-pool-size: 3
+      connection-timeout: 2000   # milliseconds
+
+shop:
+  payment:
+    api-key: demo-payment-key-123   # to see that actuator-mcp-server masks it
+  traffic:
+    enabled: true                   # calls its own endpoints so there is something to look at
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,loggers,env,threaddump
+  endpoint:
+    health:
+      show-details: always
+    env:
+      # Only for this demo. actuator-mcp-server masks secrets on its side anyway.
+      show-values: always
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: demo-shop
+    description: Demo application for actuator-mcp-server
