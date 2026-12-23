@@ -162,7 +162,10 @@ on one lock.
 
 ## Quick start
 
-Requirements: Java 17 or newer. Maven comes with the wrapper.
+Requirements: Java 17 or newer. Maven is not needed; the wrapper downloads it for building.
+
+Download [`actuator-mcp-server.jar`](https://github.com/gungorhafize/actuator-mcp-server/releases/latest/download/actuator-mcp-server.jar)
+from the latest release, or build it yourself:
 
 ```bash
 git clone https://github.com/gungorhafize/actuator-mcp-server.git
@@ -439,6 +442,10 @@ toplar, ilk yorumu yapar ve asistana tahmin yürütmek yerine somut bulgular ver
   Şifreler her zaman maskelenir.
 
 ### Hızlı başlangıç
+
+Java 17 veya üstü yeterlidir. Hazır
+[`actuator-mcp-server.jar`](https://github.com/gungorhafize/actuator-mcp-server/releases/latest/download/actuator-mcp-server.jar)
+dosyasını indirebilir ya da depoyu klonlayıp kendiniz derleyebilirsiniz:
 
 ```bash
 ./mvnw package
