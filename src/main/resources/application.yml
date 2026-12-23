@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: actuator-mcp-server
+  main:
+    # stdio server: no web server, and nothing but JSON-RPC may reach stdout
+    web-application-type: none
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        name: actuator-mcp-server
+        version: 0.1.0
+        stdio: true
+        instructions: >
+          Inspects running Spring Boot applications through their Actuator endpoints: health,
+          metrics, HTTP request statistics, thread dumps, loggers and configuration.
+          Start with diagnose_performance when someone asks why an application is slow or failing.
+          Every tool takes an optional `app`, the name from list_apps; it can be left out when one
+          application is configured. Configuration values are masked. set_log_level changes a running
+          application and is off unless the server was started with ACTUATOR_ALLOW_LOG_CHANGES=true.
+
+logging:
+  pattern:
+    console: ""   # keep stdout clean for the MCP protocol
+  file:
+    name: ${java.io.tmpdir}/actuator-mcp-server.log
+
+actuator:
+  apps:
+    # One application from environment variables. Add more as actuator.apps.<name>.url=...
+    app:
+      url: ${ACTUATOR_URL:http://localhost:8080/actuator}
+      username: ${ACTUATOR_USERNAME:}
+      password: ${ACTUATOR_PASSWORD:}
+      token: ${ACTUATOR_TOKEN:}
+  connect-timeout: 3s
+  read-timeout: 15s
+  allow-log-level-changes: ${ACTUATOR_ALLOW_LOG_CHANGES:false}
